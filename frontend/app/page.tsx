@@ -1,11 +1,10 @@
 import AppLayout from "@/components/layout/AppLayout";
+import Dashboard from "@/features/dashboard/dashboard";
 
 export default function Home() {
   return (
     <AppLayout>
-      <h1 className="text-3xl font-bold">
-        Dashboard
-      </h1>
+      <Dashboard />
     </AppLayout>
   );
 }
